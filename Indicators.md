@@ -29,7 +29,7 @@ Be carrefull of the plugin order when using indicator in another indicator. (her
         ],
         "aggTimes": ['15m', '4h', 1d'],
         "warmup": 1500,
-        "batchSize": 1000,
+        "batchSize": 10000,
         "bufferSize": 5000,
         "backtest": {
             "start": "2018-02-15 00:00:00",
