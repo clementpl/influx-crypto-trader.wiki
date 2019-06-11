@@ -40,7 +40,7 @@ curl --request POST \
             }],
         "aggTimes": ["15m", "1h", "1d"],
         "warmup": 1500,
-        "batchSize": 1000,
+        "batchSize": 10000,
         "bufferSize": 5000,
         "backtest": {
             "start": "2018-04-15 00:00:00",
